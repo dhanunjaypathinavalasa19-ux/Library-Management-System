@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "title": "Python Basics",
+    "author": "Dhanunjay",
+    "category": "Study",
+    "status": "Available",
+    "issued_to": ""
+  },
+  {
+    "id": 2,
+    "title": "Java basics",
+    "author": "Jayanti",
+    "category": "Novel",
+    "status": "Available",
+    "issued_to": ""
+  }
+]
